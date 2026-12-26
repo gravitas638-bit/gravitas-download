@@ -1,6 +1,6 @@
 ﻿# Gravitas – download
 
-Programmi di installazione di **Gravitas**, lista pesi e baricentro per yacht. Versione **0.18.0**.
+Programmi di installazione di **Gravitas**, lista pesi e baricentro per barche e navi. Versione **0.19.0**.
 
 | File | Per |
 |---|---|
